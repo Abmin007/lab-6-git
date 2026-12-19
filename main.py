@@ -8,4 +8,5 @@ def greet(name, hobby=""):
 
 
 if __name__ == "__main__":
-    print(greet(*sys.argv[1:3]) if sys.argv[1:] else greet(""))
+    name, hobby = (sys.argv[1:] + ["", ""])[:2]
+    print(greet(name, hobby))
