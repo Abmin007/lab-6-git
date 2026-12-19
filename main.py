@@ -1,6 +1,7 @@
 import sys
 
 def greet(name):
+    name = name.strip() or "друг"
     return f"{name}, с днём рождения!"
 
 
