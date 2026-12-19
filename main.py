@@ -1,6 +1,8 @@
+import sys
+
 def greet(name):
     return f"{name}, с днём рождения!"
 
 
 if __name__ == "__main__":
-    print(greet("Аня"))
+    print(greet(sys.argv[1] if len(sys.argv) > 1 else "друг"))
